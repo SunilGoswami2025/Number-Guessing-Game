@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+
+body {
+  background-color: springgreen;
+  color: #fff;
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+ 
+}
+
+header {
+  margin-bottom: 30px;
+  position: relative;
+}
+
+h1 {
+  font-size: 40px;
+  margin: 20px 0;
+}
+
+.between {
+  font-size: 14px;
+  position: absolute;
+  top: 10px;
+  right: 20px;
+}
+
+.number {
+  font-size: 40px;
+  width: 100px;
+  padding: 20px;
+  margin: 20px auto;
+  border: 2px solid blueviolet;
+  background: cornsilk;
+  color: red;
+}
+
+main {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.guess {
+  font-size: 32px;
+  width: 100px;
+  text-align: center;
+  padding: 10px;
+}
+
+.btn {
+  font-size: 16px;
+  font-family: inherit;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  background-color:burlywood;
+  color: #333;
+}
+
+.btn:hover {
+  background-color: #ccc;
+}
+
+.message {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.label-score, .label-highscore {
+  font-size: 18px;
+  margin: 10px 0;
+
+}
